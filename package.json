@@ -1,0 +1,14 @@
+{
+  "name": "memory-allocation-simulator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "题目五：固定大小连续内存的分配与回收模拟（首次适应 / 最佳适应）",
+  "main": "src/model.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
